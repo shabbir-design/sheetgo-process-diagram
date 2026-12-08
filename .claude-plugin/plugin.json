@@ -1,0 +1,8 @@
+{
+  "name": "sheetgo-process-diagram",
+  "version": "0.1.0",
+  "description": "Turn a client requirement into a Sheetgo workflow and draw it as a one-slide process flow diagram (PPTX) in Sheetgo's SOW style.",
+  "author": { "name": "Shabbir" },
+  "license": "MIT",
+  "keywords": ["sheetgo", "process-flow", "diagram", "solutions-engineering", "pptx", "skills"]
+}

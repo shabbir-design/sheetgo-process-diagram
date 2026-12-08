@@ -1,0 +1,11 @@
+{
+  "name": "shabbir-sheetgo-skills",
+  "owner": { "name": "Shabbir" },
+  "plugins": [
+    {
+      "name": "sheetgo-process-diagram",
+      "source": "./",
+      "description": "Client requirement in, Sheetgo process flow slide out."
+    }
+  ]
+}
